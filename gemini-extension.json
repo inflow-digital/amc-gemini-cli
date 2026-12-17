@@ -1,0 +1,17 @@
+{
+  "name": "amc",
+  "version": "0.11.3",
+  "description": "Browse and read files on computers you pair with AMC.",
+  "mcpServers": {
+    "amc": {
+      "httpUrl": "https://amc.inflow.com.tw/mcp",
+      "includeTools": [
+        "remote_devices",
+        "amc_list_directory",
+        "amc_read_file",
+        "amc_start_search",
+        "amc_get_more_search_results"
+      ]
+    }
+  }
+}
